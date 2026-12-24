@@ -1,0 +1,6 @@
+{
+  "name": "جورنالوڨ | JOURNALOG",
+  "description": "منصة إعلامية رقمية لتغطية التظاهرات والأنشطة الثقافية والجمعياتية والاجتماعية في تونس | Plateforme médiatique numérique dédiée à la couverture des événements culturels, associatifs et sociaux en Tunisie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
